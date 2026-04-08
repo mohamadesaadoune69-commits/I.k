@@ -34,7 +34,7 @@ A simple and clean website built using:
 ---
 
 ## 👤 Author
-- Name: MHAIMEN BK  
+- Name: ishak ka  
 - Project: I.K Website  
 
 ---
